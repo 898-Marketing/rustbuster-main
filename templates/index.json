@@ -107,8 +107,8 @@
             "heading_size_custom": 2.6,
             "heading_line_height_custom": 1.2,
             "heading_tag": "h2",
-            "text": "",
-            "text_size": "t4",
+            "text": "<p>Precision-made repair panels, built in Youngstown, Ohio.</p>",
+            "text_size": "t2",
             "button_text_size": "t6",
             "button_label_1": "Shop Frame Repair Kits",
             "button_link_1": "shopify://collections",
@@ -202,6 +202,9 @@
         "slide_DqxcLr",
         "slide_3JEwFz",
         "slide_gQbqPm"
+      ],
+      "custom_css": [
+        ".section-slideshow .banner__text--caption {font-weight: 700;}"
       ],
       "name": "Slideshow",
       "settings": {
