@@ -87,7 +87,7 @@
         "slide_DqxcLr": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/the-car-s-wheels-on-the-dirt-road-2025-02-21-05-06-21-utc_Large_b2f37ec7-807d-4127-829d-6a3b80d7f804.jpg",
+            "image": "shopify://shop_images/shutterstock_2496113551_1dcec289-1246-4d6d-91b3-d77ef0d847c0.jpg",
             "image_overlay_opacity": 38,
             "image_link": "",
             "horizontal_offset": 0,
@@ -1054,7 +1054,7 @@
         "image": "shopify://shop_images/Screenshot_2025-05-28_100249.png",
         "image_overlay_opacity": 14,
         "fix_image": false,
-        "image_ratio": "landscape_wide",
+        "image_ratio": "landscape_wider",
         "desktop_section_height": 500,
         "mobile_section_height": 500,
         "full_width": false,
@@ -1427,7 +1427,7 @@
       ],
       "name": "Image banner",
       "settings": {
-        "image": "shopify://shop_images/IMG_7236.jpg",
+        "image": "shopify://shop_images/Toyota_Tacoma_aac928f7-c3d5-44ed-8d59-75ab365502d3.jpg",
         "image_overlay_opacity": 40,
         "image_link": "",
         "fix_image": false,
