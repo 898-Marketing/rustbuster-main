@@ -141,6 +141,8 @@
       "type": "vehicle-gallery-tabs",
       "name": "Vehicle Gallery Tabs",
       "settings": {
+        "enable_sticky_header": true,
+        "collapse_description_when_pinned": false,
         "tab_style": "switch",
         "tab_alignment": "center",
         "tab_text_size": "t2",
@@ -348,6 +350,7 @@
       "blocks": {
         "gallery_item_Vzih9W": {
           "type": "gallery_item",
+          "disabled": true,
           "settings": {
             "tall": false,
             "wide": true,
