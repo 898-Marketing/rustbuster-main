@@ -309,6 +309,88 @@
         "heading_tag": "h3"
       }
     },
+    "icons_with_text_8Wfifq": {
+      "type": "icons-with-text",
+      "blocks": {
+        "icon_with_text_U69BDh": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "calendar",
+            "icon_container": "none",
+            "icon_color": "",
+            "icon_background_color": "#ededed",
+            "background_gradient": "",
+            "image_width": 40,
+            "title": "<strong>75 Years of Expertise</strong>",
+            "text": " Four generations of automotive experience",
+            "card_link": ""
+          }
+        },
+        "icon_with_text_MPYEhX": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "gear",
+            "icon_container": "none",
+            "icon_color": "",
+            "icon_background_color": "#ededed",
+            "background_gradient": "",
+            "image_width": 40,
+            "title": "<strong>Engineered Solutions</strong>",
+            "text": " Precision-designed frame repair systems",
+            "card_link": ""
+          }
+        },
+        "icon_with_text_fxjt4K": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "chat_bubbles",
+            "icon_container": "none",
+            "icon_color": "",
+            "icon_background_color": "#ededed",
+            "background_gradient": "",
+            "image_width": 40,
+            "title": "<strong>Technical Support</strong>",
+            "text": "Monday-Friday from our Ohio team",
+            "card_link": ""
+          }
+        },
+        "icon_with_text_NYMeWK": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "check_mark_only",
+            "icon_container": "none",
+            "icon_color": "",
+            "icon_background_color": "#ededed",
+            "background_gradient": "",
+            "image_width": 40,
+            "title": "<strong>Lifetime Warranty</strong>",
+            "text": "Confidence built into every product",
+            "card_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "icon_with_text_U69BDh",
+        "icon_with_text_MPYEhX",
+        "icon_with_text_fxjt4K",
+        "icon_with_text_NYMeWK"
+      ],
+      "settings": {
+        "placement": "beside",
+        "content_vertical_alignment": "items-start",
+        "column_alignment": "left",
+        "vertical_padding": 2,
+        "icon_size": 2.8,
+        "heading_size": "t6",
+        "text_size": "t6",
+        "mobile_layout": "grid",
+        "columns_mobile": "2",
+        "color_scheme": "scheme-3",
+        "line_separator": "border-bottom",
+        "visibility": "",
+        "hide_when_empty": false
+      }
+    },
     "spacer_3fgGzE": {
       "type": "spacer",
       "settings": {
@@ -334,88 +416,6 @@
         "line_color": "",
         "visibility": ""
       }
-    },
-    "icons_with_text_Wqxckf": {
-      "type": "icons-with-text",
-      "blocks": {
-        "icon_with_text_6LQzK4": {
-          "type": "icon_with_text",
-          "settings": {
-            "icon": "shield_checkmark",
-            "icon_container": "none",
-            "icon_color": "",
-            "icon_background_color": "#ededed",
-            "background_gradient": "",
-            "image_width": 40,
-            "title": "<strong>WELL TRUSTED</strong>",
-            "text": "Over 100k customers",
-            "card_link": ""
-          }
-        },
-        "icon_with_text_4ef7CA": {
-          "type": "icon_with_text",
-          "settings": {
-            "icon": "truck",
-            "icon_container": "none",
-            "icon_color": "",
-            "icon_background_color": "#ededed",
-            "background_gradient": "",
-            "image_width": 40,
-            "title": "<strong>SUPER FAST</strong>",
-            "text": "With Express delivery",
-            "card_link": ""
-          }
-        },
-        "icon_with_text_nGzfRe": {
-          "type": "icon_with_text",
-          "settings": {
-            "icon": "chat_bubbles",
-            "icon_container": "none",
-            "icon_color": "",
-            "icon_background_color": "#ededed",
-            "background_gradient": "",
-            "image_width": 40,
-            "title": "<strong>EXPERT HELP</strong>",
-            "text": "Seven days a week",
-            "card_link": ""
-          }
-        },
-        "icon_with_text_xn8Win": {
-          "type": "icon_with_text",
-          "settings": {
-            "icon": "price_tags",
-            "icon_container": "none",
-            "icon_color": "",
-            "icon_background_color": "#ededed",
-            "background_gradient": "",
-            "image_width": 40,
-            "title": "<strong>BEST PRICES</strong>",
-            "text": "Unbeatable value",
-            "card_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "icon_with_text_6LQzK4",
-        "icon_with_text_4ef7CA",
-        "icon_with_text_nGzfRe",
-        "icon_with_text_xn8Win"
-      ],
-      "settings": {
-        "placement": "beside",
-        "content_vertical_alignment": "items-start",
-        "column_alignment": "left",
-        "vertical_padding": 2,
-        "icon_size": 2.8,
-        "heading_size": "t6",
-        "text_size": "t6",
-        "mobile_layout": "carousel",
-        "columns_mobile": "2",
-        "color_scheme": "scheme-1",
-        "line_separator": "",
-        "visibility": "",
-        "hide_when_empty": false
-      }
     }
   },
   "order": [
@@ -424,8 +424,8 @@
     "175623787640361647",
     "multicolumn_YGQgDi",
     "contact_form_QkxQTX",
+    "icons_with_text_8Wfifq",
     "spacer_3fgGzE",
-    "spacer_qWBT7U",
-    "icons_with_text_Wqxckf"
+    "spacer_qWBT7U"
   ]
 }
