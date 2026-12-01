@@ -544,7 +544,7 @@
           "background_accent": "",
           "text": "#f8f9fa",
           "link": "#ffffff",
-          "caption": "#121212",
+          "caption": "#FFFFFF",
           "accent": "#c1462b",
           "accent_gradient": "linear-gradient(139deg, rgba(251, 51, 166, 1), rgba(127, 72, 176, 1) 50%, rgba(48, 145, 211, 1) 100%)",
           "heading": "#f8f9fa",

@@ -92,18 +92,18 @@
             "image_link": "",
             "horizontal_offset": 0,
             "vertical_offset": 0,
-            "desktop_content_position": "md:justify-end md:items-center",
+            "desktop_content_position": "md:justify-start md:items-center",
             "mobile_content_position": "justify-end items-center",
             "content_max_width": "m",
             "desktop_content_alignment": "left",
             "mobile_content_alignment": "left",
-            "show_text_box": "desktop",
-            "caption": "",
+            "show_text_box": "off",
+            "caption": "Frame repair kits for trucks and Jeep® vehicles",
             "caption_text_style": "caption-with-letter-spacing",
-            "caption_text_size": "t6",
+            "caption_text_size": "t4",
             "heading": "Find the Right Kit for Your Vehicle",
             "heading_italic_convert": "",
-            "heading_size": "h1",
+            "heading_size": "h0",
             "heading_size_custom": 2.6,
             "heading_line_height_custom": 1.2,
             "heading_tag": "h2",
@@ -123,6 +123,7 @@
         },
         "slide_3JEwFz": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/shutterstock_2496113551_1dcec289-1246-4d6d-91b3-d77ef0d847c0.jpg",
             "image_overlay_opacity": 38,
@@ -731,6 +732,7 @@
         "text_fQKBr3",
         "buttons_kXMjdp"
       ],
+      "disabled": true,
       "custom_css": [
         ".rich-text {background-image: url(https://cdn.shopify.com/s/files/1/0529/7445/2920/files/TireTexture-02-Large.png?v=1755200946);}"
       ],
