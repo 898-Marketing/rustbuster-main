@@ -434,7 +434,8 @@
           "type": "text",
           "settings": {
             "heading": "Installation",
-            "text": "{{ product.metafields.custom.installation_summary | metafield_tag }}",
+            "text": "",
+            "metafield_key": "",
             "text_size": "t3"
           }
         },
@@ -442,7 +443,8 @@
           "type": "text",
           "settings": {
             "heading": "Warranty",
-            "text": "{{ product.metafields.custom.warranty | metafield_tag }}",
+            "text": "",
+            "metafield_key": "",
             "text_size": "t3"
           }
         }
