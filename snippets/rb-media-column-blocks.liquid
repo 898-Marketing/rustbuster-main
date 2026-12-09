@@ -13,7 +13,7 @@
     {%- unless is_hidden -%}
       {%- case block.type -%}
         {%- when 'trust_badges' -%}
-          {%- render 'rb-trust-badges', block: block -%}
+          {%- render 'rb-trust-badges', block: block, product: product -%}
         {%- when 'installer_cta' -%}
           {%- render 'rb-installer-cta', block: block -%}
       {%- endcase -%}
