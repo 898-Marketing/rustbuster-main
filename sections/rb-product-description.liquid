@@ -10,7 +10,7 @@
   - Summary:          custom.short_summary
   - Platform:         custom.platform > rust_context (Platform metaobject)
   - Repair + diagram: custom.what_it_repairs, custom.location_diagram (caption = image alt text)
-  - Specs:            native product description
+  - Specs:            custom.specs (multi-line text, one "Label: Value" per line)
   - Needed parts:     custom.needed_part (Needed part metaobjects: product + note)
   - Text:             theme editor rich text (Installation, Warranty), optionally overridden
                       per product by the metafield key set on the block (e.g. custom.warranty)
@@ -131,12 +131,36 @@
                     {%- endif -%}
 
                   {%- when 'description' -%}
-                    {%- if product.description != blank -%}
+                    {%- if mf.specs != blank -%}
+                      {%- assign spec_lines = mf.specs.value | newline_to_br | split: '<br />' -%}
                       <div class="rb-pd__block" {{ block.shopify_attributes }}>
                         {%- if block.settings.heading != blank -%}
                           <h3 class="rb-pd__heading {{ section.settings.subheading_size }}">{{ block.settings.heading | escape }}</h3>
                         {%- endif -%}
-                        <div class="rte rb-pd__specs">{{ product.description }}</div>
+                        <div class="rte rb-pd__specs">
+                          <table>
+                            <tbody>
+                              {%- for line in spec_lines -%}
+                                {%- assign row = line | strip -%}
+                                {%- if row == blank -%}{%- continue -%}{%- endif -%}
+                                {%- if row contains ':' -%}
+                                  {%- liquid
+                                    assign spec_label = row | split: ':' | first | strip
+                                    assign spec_value = row | remove_first: spec_label | remove_first: ':' | strip
+                                  -%}
+                                  <tr>
+                                    <th scope="row">{{ spec_label | escape }}</th>
+                                    <td>{{ spec_value | escape }}</td>
+                                  </tr>
+                                {%- else -%}
+                                  <tr>
+                                    <td colspan="2">{{ row | escape }}</td>
+                                  </tr>
+                                {%- endif -%}
+                              {%- endfor -%}
+                            </tbody>
+                          </table>
+                        </div>
                       </div>
                     {%- endif -%}
 
@@ -285,7 +309,7 @@
     line-height: 1.4;
   }
 
-  /* Specs table typed into the native description */
+  /* Specs table built from custom.specs */
   .rb-pd__specs table {
     width: 100%;
     border-collapse: collapse;
@@ -299,9 +323,13 @@
     text-align: left;
     vertical-align: top;
   }
+  .rb-pd__specs th,
   .rb-pd__specs tr > :first-child {
     width: 34%;
     font-weight: 400;
+  }
+  .rb-pd__specs td[colspan] {
+    width: auto;
   }
   .rb-pd__specs tr > :last-child {
     font-weight: 600;
@@ -585,12 +613,12 @@
     },
     {
       "type": "description",
-      "name": "Specs (description)",
+      "name": "Specs table",
       "limit": 1,
       "settings": [
         {
           "type": "paragraph",
-          "content": "Source: the product's own Description field."
+          "content": "Source: custom.specs (multi-line text). One spec per line as Label: Value, e.g. Length: 18.00 in."
         },
         {
           "type": "text",
