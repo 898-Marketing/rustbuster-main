@@ -387,6 +387,12 @@
     "rb_product_description_dFbWFE": {
       "type": "rb-product-description",
       "blocks": {
+        "description_GBaycD": {
+          "type": "description",
+          "settings": {
+            "heading": "Specs"
+          }
+        },
         "title_hCW8e3": {
           "type": "title",
           "settings": {
@@ -401,15 +407,6 @@
             "text_size": "t2"
           }
         },
-        "text_B3YYFD": {
-          "type": "text",
-          "settings": {
-            "heading": "Specs",
-            "text": "",
-            "metafield_key": "custom.specs_table",
-            "text_size": "t3"
-          }
-        },
         "platform_6j8b4w": {
           "type": "platform",
           "settings": {
@@ -421,13 +418,6 @@
           "settings": {
             "heading": "What it repairs",
             "show_caption": true
-          }
-        },
-        "description_GBaycD": {
-          "type": "description",
-          "disabled": true,
-          "settings": {
-            "heading": "Specs"
           }
         },
         "needed_parts_ep7c3d": {
@@ -459,12 +449,11 @@
         }
       },
       "block_order": [
+        "description_GBaycD",
         "title_hCW8e3",
         "summary_LiAYkX",
-        "text_B3YYFD",
         "platform_6j8b4w",
         "repair_diagram_DXmXrV",
-        "description_GBaycD",
         "needed_parts_ep7c3d",
         "text_E3MaH7",
         "text_UDbgq6"
