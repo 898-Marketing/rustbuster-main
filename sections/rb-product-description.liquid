@@ -12,7 +12,8 @@
   - Repair + diagram: custom.what_it_repairs, custom.location_diagram (caption = image alt text)
   - Specs:            native product description
   - Needed parts:     custom.needed_part (Needed part metaobjects: product + note)
-  - Text:             theme editor rich text (Installation, Warranty)
+  - Text:             theme editor rich text (Installation, Warranty), optionally overridden
+                      per product by the metafield key set on the block (e.g. custom.warranty)
 
   Fallback: products without custom.short_summary show only the native
   description, exactly like the current Rich text section.
@@ -182,12 +183,23 @@
                     {%- endif -%}
 
                   {%- when 'text' -%}
-                    {%- if block.settings.text != blank -%}
+                    {%- liquid
+                      assign text_html = block.settings.text
+                      if block.settings.metafield_key contains '.'
+                        assign mf_namespace = block.settings.metafield_key | split: '.' | first | strip
+                        assign mf_key = block.settings.metafield_key | split: '.' | last | strip
+                        assign text_mf = product.metafields[mf_namespace][mf_key]
+                        if text_mf != blank
+                          assign text_html = text_mf | metafield_tag
+                        endif
+                      endif
+                    -%}
+                    {%- if text_html != blank -%}
                       <div class="rb-pd__block" {{ block.shopify_attributes }}>
                         {%- if block.settings.heading != blank -%}
                           <h3 class="rb-pd__heading {{ section.settings.subheading_size }}">{{ block.settings.heading | escape }}</h3>
                         {%- endif -%}
-                        <div class="rte {{ block.settings.text_size }}">{{ block.settings.text }}</div>
+                        <div class="rte {{ block.settings.text_size }}">{{ text_html }}</div>
                       </div>
                     {%- endif -%}
 
@@ -633,7 +645,7 @@
       "settings": [
         {
           "type": "paragraph",
-          "content": "Same text on every product (e.g. Installation, Warranty)."
+          "content": "Default text for every product (e.g. Installation, Warranty). Add a metafield key below to let individual products override it."
         },
         {
           "type": "text",
@@ -644,6 +656,13 @@
           "type": "richtext",
           "id": "text",
           "label": "Text"
+        },
+        {
+          "type": "text",
+          "id": "metafield_key",
+          "label": "Product metafield override",
+          "placeholder": "custom.warranty",
+          "info": "Optional. When a product has a value in this metafield, it replaces the text above."
         },
         {
           "type": "select",
@@ -681,7 +700,8 @@
           "type": "text",
           "settings": {
             "heading": "Warranty",
-            "text": "<p>Every Rust Buster frame section is backed by our Lifetime Warranty.</p>"
+            "text": "<p>Every Rust Buster frame section is backed by our Lifetime Warranty.</p>",
+            "metafield_key": "custom.warranty"
           }
         }
       ]
