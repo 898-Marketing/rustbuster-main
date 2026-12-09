@@ -10,7 +10,7 @@
   - Summary:          custom.short_summary
   - Platform:         custom.platform > rust_context (Platform metaobject)
   - Repair + diagram: custom.what_it_repairs, custom.location_diagram (caption = image alt text)
-  - Specs:            custom.specs (multi-line text, one "Label: Value" per line)
+  - Specs Table:            custom.specs_table (multi-line text, one "Label: Value" per line)
   - Needed parts:     custom.needed_part (Needed part metaobjects: product + note)
   - Text:             theme editor rich text (Installation, Warranty), optionally overridden
                       per product by the metafield key set on the block (e.g. custom.warranty)
@@ -131,8 +131,8 @@
                     {%- endif -%}
 
                   {%- when 'description' -%}
-                    {%- if mf.specs != blank -%}
-                      {%- assign spec_lines = mf.specs.value | newline_to_br | split: '<br />' -%}
+                    {%- if mf.specs_table != blank -%}
+                      {%- assign spec_lines = mf.specs_table.value | newline_to_br | split: '<br />' -%}
                       <div class="rb-pd__block" {{ block.shopify_attributes }}>
                         {%- if block.settings.heading != blank -%}
                           <h3 class="rb-pd__heading {{ section.settings.subheading_size }}">{{ block.settings.heading | escape }}</h3>
