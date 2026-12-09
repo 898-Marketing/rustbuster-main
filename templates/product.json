@@ -442,7 +442,7 @@
           "type": "text",
           "settings": {
             "heading": "Warranty",
-            "text": "<p>Every Rust Buster frame section is backed by our Lifetime Warranty.</p>",
+            "text": "{{ product.metafields.custom.warranty | metafield_tag }}",
             "text_size": "t3"
           }
         }
@@ -708,8 +708,19 @@
           "type": "collapsible_row",
           "repeater": "{{ product.metafields.custom.faq_items.value }}",
           "settings": {
+            "row_open": false,
             "heading": "{{ block.repeater.question.value }}",
-            "row_content": "{{ block.repeater.answer | metafield_tag }}"
+            "icon": "check_mark",
+            "image_width": 20,
+            "row_heading_tag": "h3",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": "",
+            "content_embed": "",
+            "button_text_size": "t3",
+            "button_label_1": "",
+            "button_link_1": "/",
+            "button_style_1": "primary",
+            "button_style_1_show_arrow": false
           }
         }
       },
@@ -717,7 +728,7 @@
         "collapsible_row_UPgR8m"
       ],
       "custom_css": [
-        ".accordion__image {display: none; }"
+        ".accordion__image {display: none;}"
       ],
       "settings": {
         "one_row_at_a_time": true,
