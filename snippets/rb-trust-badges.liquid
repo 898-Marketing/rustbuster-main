@@ -1,11 +1,25 @@
+{%- comment -%}
+  Trust badges: product metafield custom.trust_badges (list) overrides the block settings.
+  Block settings badge_1 to badge_6 act as the store-wide default.
+{%- endcomment -%}
+{%- assign mf_badges = product.metafields.custom.trust_badges.value -%}
+
 {%- capture badges -%}
-  {%- for i in (1..6) -%}
-    {%- assign setting_id = 'badge_' | append: i -%}
-    {%- assign badge = block.settings[setting_id] -%}
-    {%- if badge != blank -%}
-      <li class="rb-pill"><i aria-hidden="true">&#10003;</i> {{ badge | escape }}</li>
-    {%- endif -%}
-  {%- endfor -%}
+  {%- if mf_badges != blank -%}
+    {%- for badge in mf_badges -%}
+      {%- if badge != blank -%}
+        <li class="rb-pill"><i aria-hidden="true">&#10003;</i> {{ badge | escape }}</li>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- else -%}
+    {%- for i in (1..6) -%}
+      {%- assign setting_id = 'badge_' | append: i -%}
+      {%- assign badge = block.settings[setting_id] -%}
+      {%- if badge != blank -%}
+        <li class="rb-pill"><i aria-hidden="true">&#10003;</i> {{ badge | escape }}</li>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
 {%- endcapture -%}
 
 {%- if badges != blank -%}
