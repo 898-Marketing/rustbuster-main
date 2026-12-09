@@ -434,7 +434,7 @@
           "type": "text",
           "settings": {
             "heading": "Installation",
-            "text": "<p>Welding is required. The Install Guide tab has the tools list, printable instructions, and a video walkthrough. Not welding it yourself? <a href=\"/pages/locate-a-dealer\" title=\"Locate an installer\">Find an installer</a> who has worked with Rust Buster parts.</p>",
+            "text": "{{ product.metafields.custom.installation_summary | metafield_tag }}",
             "text_size": "t3"
           }
         },
