@@ -435,7 +435,7 @@
           "settings": {
             "heading": "Installation",
             "text": "",
-            "metafield_key": "",
+            "metafield_key": "custom.installation_summary",
             "text_size": "t3"
           }
         },
@@ -443,8 +443,8 @@
           "type": "text",
           "settings": {
             "heading": "Warranty",
-            "text": "",
-            "metafield_key": "",
+            "text": "<p>Every Rust Buster frame section is backed by our Lifetime Warranty.</p>",
+            "metafield_key": "custom.warranty",
             "text_size": "t3"
           }
         }
