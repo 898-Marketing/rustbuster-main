@@ -8,7 +8,8 @@
   - Heading:            part number from the product title (e.g. RB7423) + "Installation Guide"
   - Intro:              theme editor rich text (same on every product)
   - Install at a glance:
-      Welding tile      shows when custom.tools_needed includes a welder
+      Welding tile      custom.welding (preset choice). If empty, falls back to the block's
+                        default value when custom.tools_needed includes a welder
       Sold tile         shows when the product has a "Side" option
       Skill level       custom.skill_level
       Tools needed      custom.tools_needed
@@ -67,14 +68,20 @@
                       assign tools = mf.tools_needed.value
                       assign skill = mf.skill_level.value
 
-                      assign needs_welding = false
-                      for tool in tools
-                        assign tool_lc = tool | downcase
-                        if tool_lc contains 'welder'
-                          assign needs_welding = true
-                          break
-                        endif
-                      endfor
+                      # Welding: the product's metafield wins; otherwise fall back to the
+                      # block's default value when the tools list includes a welder.
+                      assign welding_value = ''
+                      if mf.welding != blank
+                        assign welding_value = mf.welding.value
+                      else
+                        for tool in tools
+                          assign tool_lc = tool | downcase
+                          if tool_lc contains 'welder'
+                            assign welding_value = block.settings.welding_value
+                            break
+                          endif
+                        endfor
+                      endif
 
                       assign sold_by_side = false
                       assign side_option = block.settings.side_option | downcase | strip
@@ -87,7 +94,7 @@
                       endfor
 
                       assign has_tiles = false
-                      if needs_welding or sold_by_side or skill != blank
+                      if welding_value != blank or sold_by_side or skill != blank
                         assign has_tiles = true
                       endif
                     -%}
@@ -99,12 +106,12 @@
 
                         {%- if has_tiles -%}
                           <ul class="rb-ig__tiles" role="list">
-                            {%- if needs_welding -%}
+                            {%- if welding_value != blank -%}
                               <li class="rb-ig__tile">
                                 <svg class="rb-ig__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20l6-6"/><path d="M14 4l6 6-8 8-6-6z"/></svg>
                                 <span class="rb-ig__tile-text">
                                   <span class="rb-ig__label">{{ block.settings.welding_label | escape }}</span>
-                                  <span class="rb-ig__value">{{ block.settings.welding_value | escape }}</span>
+                                  <span class="rb-ig__value">{{ welding_value | escape }}</span>
                                 </span>
                               </li>
                             {%- endif -%}
@@ -485,7 +492,7 @@
       "settings": [
         {
           "type": "paragraph",
-          "content": "Sources: custom.skill_level and custom.tools_needed. The Welding tile shows when the tools list includes a welder; the Sold tile shows when the product has the side option below."
+          "content": "Sources: custom.welding, custom.skill_level and custom.tools_needed. The Sold tile shows when the product has the side option below."
         },
         {
           "type": "text",
@@ -506,7 +513,8 @@
           "type": "text",
           "id": "welding_value",
           "default": "Required",
-          "label": "Value"
+          "label": "Default value",
+          "info": "Shows when the product's Welding metafield is empty and its tools list includes a welder. Products with the Welding metafield filled in show that value instead."
         },
         {
           "type": "header",
