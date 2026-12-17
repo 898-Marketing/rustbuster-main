@@ -635,6 +635,69 @@
         "visibility": ""
       }
     },
+    "collapsible_content_t3C4Tq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_UPgR8m": {
+          "type": "collapsible_row",
+          "repeater": "{{ product.metafields.custom.faq_items.value }}",
+          "settings": {
+            "row_open": false,
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "image_width": 20,
+            "row_heading_tag": "h3",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": "",
+            "content_embed": "",
+            "button_text_size": "t3",
+            "button_label_1": "",
+            "button_link_1": "/",
+            "button_style_1": "primary",
+            "button_style_1_show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_UPgR8m"
+      ],
+      "custom_css": [
+        ".accordion__image {display: none;}"
+      ],
+      "settings": {
+        "one_row_at_a_time": true,
+        "show_line_separator": true,
+        "row_heading_size": "t2",
+        "row_text_size": "t4",
+        "show_header_beside": true,
+        "desktop_media_width": 40,
+        "layout": "media_first",
+        "show_search_box": false,
+        "content_max_width": "l",
+        "desktop_heading_alignment": "left",
+        "mobile_heading_alignment": "left",
+        "title": "Any questions?",
+        "italic_convert": "",
+        "heading_size": "h2",
+        "text": "<p>Our team is happy to help. Whether you have questions about fitment, installation, or your order, don't hesitate to reach out. We're committed to making sure you get the right parts and the support you need.</p>",
+        "text_size": "t3",
+        "button_label": "View All FAQs",
+        "button_link": "shopify://pages/faq",
+        "button_style": "secondary",
+        "button_text_size": "t5",
+        "button_style_show_arrow": true,
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "",
+        "show_content_shadow": true,
+        "line_separator": "",
+        "top_padding": "pt-s",
+        "bottom_padding": "pb-s",
+        "heading_tag": "h3",
+        "visibility": "",
+        "hide_when_empty": true,
+        "render_schema": true
+      }
+    },
     "related-products": {
       "type": "related-products",
       "settings": {
@@ -720,69 +783,6 @@
         "bottom_padding": "pb-s15",
         "visibility": "both",
         "hide_when_empty": false
-      }
-    },
-    "collapsible_content_t3C4Tq": {
-      "type": "collapsible-content",
-      "blocks": {
-        "collapsible_row_UPgR8m": {
-          "type": "collapsible_row",
-          "repeater": "{{ product.metafields.custom.faq_items.value }}",
-          "settings": {
-            "row_open": false,
-            "heading": "{{ block.repeater.question.value }}",
-            "icon": "check_mark",
-            "image_width": 20,
-            "row_heading_tag": "h3",
-            "row_content": "{{ block.repeater.answer | metafield_tag }}",
-            "page": "",
-            "content_embed": "",
-            "button_text_size": "t3",
-            "button_label_1": "",
-            "button_link_1": "/",
-            "button_style_1": "primary",
-            "button_style_1_show_arrow": false
-          }
-        }
-      },
-      "block_order": [
-        "collapsible_row_UPgR8m"
-      ],
-      "custom_css": [
-        ".accordion__image {display: none;}"
-      ],
-      "settings": {
-        "one_row_at_a_time": true,
-        "show_line_separator": true,
-        "row_heading_size": "t2",
-        "row_text_size": "t4",
-        "show_header_beside": true,
-        "desktop_media_width": 40,
-        "layout": "media_first",
-        "show_search_box": false,
-        "content_max_width": "l",
-        "desktop_heading_alignment": "left",
-        "mobile_heading_alignment": "left",
-        "title": "Any questions?",
-        "italic_convert": "",
-        "heading_size": "h2",
-        "text": "<p>Our team is happy to help. Whether you have questions about fitment, installation, or your order, don't hesitate to reach out. We're committed to making sure you get the right parts and the support you need.</p>",
-        "text_size": "t3",
-        "button_label": "View All FAQs",
-        "button_link": "shopify://pages/faq",
-        "button_style": "secondary",
-        "button_text_size": "t5",
-        "button_style_show_arrow": true,
-        "section_color_scheme": "scheme-1",
-        "color_scheme": "",
-        "show_content_shadow": true,
-        "line_separator": "",
-        "top_padding": "pt-s",
-        "bottom_padding": "pb-s",
-        "heading_tag": "h3",
-        "visibility": "",
-        "hide_when_empty": true,
-        "render_schema": true
       }
     },
     "icons_with_text_MphYjD": {
@@ -1135,10 +1135,10 @@
     "rb_install_guide_GgaPHQ",
     "rich_text_qyDrRN",
     "1757957368402a8d5d",
+    "collapsible_content_t3C4Tq",
     "related-products",
     "spacer_9qJUFC",
     "ribbon_banner_pxNBa9",
-    "collapsible_content_t3C4Tq",
     "icons_with_text_MphYjD",
     "testimonials_wGiqtd",
     "recently_viewed_WRF76n",
