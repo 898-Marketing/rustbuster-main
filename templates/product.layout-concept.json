@@ -34,6 +34,13 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "custom_liquid_LyepzT": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<script>\n(function () {\n  function moveSpecs() {\n    const gallery = document.querySelector(\n      '.rb-pdp .product__media-wrapper'\n    );\n\n    const specs = document.querySelector('.rb-pd__specs');\n\n    if (!gallery || !specs) return;\n\n    const block = specs.closest('.rb-pd__block');\n\n    if (!block) return;\n\n    if (!block._originalPosition) {\n      block._originalPosition = document.createComment('Specs position');\n      block.before(block._originalPosition);\n    }\n\n    if (window.innerWidth >= 750) {\n     const installer = gallery.querySelector(':scope > .small-hide');\n\nif (installer) {\n  gallery.insertBefore(block, installer);\n} else {\n  gallery.appendChild(block);\n}\n      block.classList.add('rb-gallery-specs');\n    } else {\n      block._originalPosition.after(block);\n      block.classList.remove('rb-gallery-specs');\n    }\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', moveSpecs);\n  } else {\n    moveSpecs();\n  }\n\n  window.addEventListener('resize', moveSpecs);\n  document.addEventListener('shopify:section:load', moveSpecs);\n})();\n</script>\n\n<style>\n.rb-gallery-specs {\n  width: 100%;\n  margin-top: 24px;\n}\n\n.rb-gallery-specs .rb-pd__heading {\n  font-size: 24px;\n  font-weight: 700;\n  margin-bottom: 12px;\n}\n\n.rb-gallery-specs table {\n  width: 100%;\n  font-size: 15px;\n  table-layout: fixed;\n}\n\n.rb-gallery-specs th,\n.rb-gallery-specs td {\n  padding: 10px 12px;\n  overflow-wrap: anywhere;\n}\n\n.rb-gallery-specs tr > :first-child {\n  width: 42%;\n}\n</style>",
+            "stock_visibility": "either"
+          }
+        },
         "sku_Rb7Qx2": {
           "type": "sku",
           "settings": {
@@ -251,6 +258,7 @@
         },
         "trust_badges_Rb5Hn8": {
           "type": "trust_badges",
+          "disabled": true,
           "settings": {
             "badge_1": "Made in the USA",
             "badge_2": "Laser-cut, CNC-formed",
@@ -273,6 +281,7 @@
         }
       },
       "block_order": [
+        "custom_liquid_LyepzT",
         "sku_Rb7Qx2",
         "richtext_V78c8D",
         "rating_PyGT9p",
