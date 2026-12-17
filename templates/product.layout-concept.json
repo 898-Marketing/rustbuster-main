@@ -34,13 +34,6 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "custom_liquid_LyepzT": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<script>\n(function () {\n  function moveSpecs() {\n    const gallery = document.querySelector(\n      '.rb-pdp .product__media-wrapper'\n    );\n\n    const specs = document.querySelector('.rb-pd__specs');\n\n    if (!gallery || !specs) return;\n\n    const block = specs.closest('.rb-pd__block');\n\n    if (!block) return;\n\n    if (!block._originalPosition) {\n      block._originalPosition = document.createComment('Specs position');\n      block.before(block._originalPosition);\n    }\n\n    if (window.innerWidth >= 750) {\n     const installer = gallery.querySelector(':scope > .small-hide');\n\nif (installer) {\n  gallery.insertBefore(block, installer);\n} else {\n  gallery.appendChild(block);\n}\n      block.classList.add('rb-gallery-specs');\n    } else {\n      block._originalPosition.after(block);\n      block.classList.remove('rb-gallery-specs');\n    }\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', moveSpecs);\n  } else {\n    moveSpecs();\n  }\n\n  window.addEventListener('resize', moveSpecs);\n  document.addEventListener('shopify:section:load', moveSpecs);\n})();\n</script>\n\n<style>\n.rb-gallery-specs {\n  width: 100%;\n  margin-top: 24px;\n}\n\n.rb-gallery-specs .rb-pd__heading {\n  font-size: 24px;\n  font-weight: 700;\n  margin-bottom: 12px;\n}\n\n.rb-gallery-specs table {\n  width: 100%;\n  font-size: 15px;\n  table-layout: fixed;\n}\n\n.rb-gallery-specs th,\n.rb-gallery-specs td {\n  padding: 10px 12px;\n  overflow-wrap: anywhere;\n}\n\n.rb-gallery-specs tr > :first-child {\n  width: 42%;\n}\n</style>",
-            "stock_visibility": "either"
-          }
-        },
         "sku_Rb7Qx2": {
           "type": "sku",
           "settings": {
@@ -238,6 +231,13 @@
             "show_pickup_availability": false
           }
         },
+        "custom_liquid_LyepzT": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div id=\"rb-mobile-specs\"></div>\n\n<script>\n(function () {\n  function moveSpecs() {\n    const gallery = document.querySelector(\n      '.rb-pdp .product__media-wrapper'\n    );\n\n    const specs = document.querySelector('.rb-pd__specs');\n    const mobileTarget = document.getElementById('rb-mobile-specs');\n\n    if (!gallery || !specs || !mobileTarget) return;\n\n    const block = specs.closest('.rb-pd__block');\n\n    if (!block) return;\n\n    if (window.innerWidth >= 750) {\n      const installer = gallery.querySelector(':scope > .small-hide');\n\n      if (installer) {\n        gallery.insertBefore(block, installer);\n      } else {\n        gallery.appendChild(block);\n      }\n\n      block.classList.add('rb-gallery-specs');\n\n    } else {\n      mobileTarget.appendChild(block);\n      block.classList.add('rb-gallery-specs');\n    }\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', moveSpecs);\n  } else {\n    moveSpecs();\n  }\n\n  window.addEventListener('resize', moveSpecs);\n  document.addEventListener('shopify:section:load', moveSpecs);\n})();\n</script>\n\n<style>\n.rb-gallery-specs {\n  width: 100%;\n  margin-top: 24px;\n  margin-bottom: 24px;\n}\n\n.rb-gallery-specs .rb-pd__heading {\n  font-size: 24px;\n  font-weight: 700;\n  margin-bottom: 12px;\n}\n\n.rb-gallery-specs table {\n  width: 100%;\n  font-size: 15px;\n  table-layout: fixed;\n}\n\n.rb-gallery-specs th,\n.rb-gallery-specs td {\n  padding: 10px 12px;\n  overflow-wrap: anywhere;\n}\n\n.rb-gallery-specs tr > :first-child {\n  width: 42%;\n}\n\n@media screen and (max-width: 749px) {\n\n  #rb-mobile-specs,\n  .rb-gallery-specs,\n  .rb-gallery-specs .rb-pd__specs,\n  .rb-gallery-specs .rte,\n  .rb-gallery-specs .table-wrapper {\n    width: 100% !important;\n    max-width: 100% !important;\n    min-width: 0 !important;\n    box-sizing: border-box !important;\n  }\n\n  .rb-gallery-specs {\n    margin-top: 16px;\n    margin-bottom: 16px;\n  }\n\n  .rb-gallery-specs .rb-pd__heading {\n    font-size: 22px;\n    margin-bottom: 10px;\n  }\n\n  .rb-gallery-specs table {\n    width: 100% !important;\n    max-width: 100% !important;\n    min-width: 0 !important;\n    table-layout: fixed !important;\n    border-collapse: collapse;\n    font-size: 13px !important;\n  }\n\n  .rb-gallery-specs th,\n  .rb-gallery-specs td {\n    min-width: 0 !important;\n    padding: 8px 6px !important;\n    font-size: 13px !important;\n    line-height: 1.3 !important;\n    white-space: normal !important;\n    overflow-wrap: anywhere !important;\n    box-sizing: border-box !important;\n    vertical-align: middle !important;\n  }\n\n  .rb-gallery-specs tr > :first-child:not([colspan]) {\n    width: 40% !important;\n  }\n\n  .rb-gallery-specs tr > :last-child:not([colspan]) {\n    width: 60% !important;\n  }\n\n  .rb-gallery-specs td[colspan] {\n    width: 100% !important;\n  }\n}\n</style>",
+            "stock_visibility": "either"
+          }
+        },
         "mw_bundle_builder_addons_app_block_4ArxPR": {
           "type": "shopify://apps/mw-bundle-builder/blocks/addons-app-block/5bcb1a6d-53b5-4d9c-b4f9-19f6620da62b",
           "settings": {}
@@ -281,7 +281,6 @@
         }
       },
       "block_order": [
-        "custom_liquid_LyepzT",
         "sku_Rb7Qx2",
         "richtext_V78c8D",
         "rating_PyGT9p",
@@ -299,6 +298,7 @@
         "variant_picker",
         "richtext_XXGLHa",
         "buy_buttons",
+        "custom_liquid_LyepzT",
         "mw_bundle_builder_addons_app_block_4ArxPR",
         "spacer_mE94Fg",
         "trust_badges_Rb5Hn8",
