@@ -435,7 +435,7 @@
           "type": "repair_diagram",
           "settings": {
             "heading": "What it repairs",
-            "show_caption": true
+            "show_caption": false
           }
         },
         "needed_parts_ep7c3d": {
