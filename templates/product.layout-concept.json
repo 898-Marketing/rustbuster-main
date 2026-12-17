@@ -231,6 +231,14 @@
             "show_pickup_availability": false
           }
         },
+        "text_UiXY6J": {
+          "type": "text",
+          "settings": {
+            "text": "<strong>Bundle & Save</strong>",
+            "text_style": "body",
+            "text_size": "t0"
+          }
+        },
         "custom_liquid_LyepzT": {
           "type": "custom_liquid",
           "settings": {
@@ -298,6 +306,7 @@
         "variant_picker",
         "richtext_XXGLHa",
         "buy_buttons",
+        "text_UiXY6J",
         "custom_liquid_LyepzT",
         "mw_bundle_builder_addons_app_block_4ArxPR",
         "spacer_mE94Fg",
