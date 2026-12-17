@@ -411,20 +411,6 @@
             "heading": "Product Specifications"
           }
         },
-        "title_hCW8e3": {
-          "type": "title",
-          "settings": {
-            "remove_brand_prefix": true,
-            "heading_tag": "h2",
-            "heading_size": "h3"
-          }
-        },
-        "summary_LiAYkX": {
-          "type": "summary",
-          "settings": {
-            "text_size": "t2"
-          }
-        },
         "platform_6j8b4w": {
           "type": "platform",
           "settings": {
@@ -436,6 +422,21 @@
           "settings": {
             "heading": "What it repairs",
             "show_caption": false
+          }
+        },
+        "text_UYcCzz": {
+          "type": "text",
+          "settings": {
+            "heading": "Why Rust Buster?",
+            "text": "",
+            "metafield_key": "custom.warranty",
+            "text_size": "t3"
+          }
+        },
+        "summary_LiAYkX": {
+          "type": "summary",
+          "settings": {
+            "text_size": "t2"
           }
         },
         "needed_parts_ep7c3d": {
@@ -468,10 +469,10 @@
       },
       "block_order": [
         "description_GBaycD",
-        "title_hCW8e3",
-        "summary_LiAYkX",
         "platform_6j8b4w",
         "repair_diagram_DXmXrV",
+        "text_UYcCzz",
+        "summary_LiAYkX",
         "needed_parts_ep7c3d",
         "text_E3MaH7",
         "text_UDbgq6"
