@@ -462,7 +462,7 @@
           "type": "text",
           "settings": {
             "heading": "Warranty",
-            "text": "<p>Every Rust Buster frame section is backed by our Lifetime Warranty.</p>",
+            "text": "",
             "metafield_key": "custom.warranty",
             "text_size": "t3"
           }
