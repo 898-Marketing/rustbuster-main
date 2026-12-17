@@ -429,12 +429,13 @@
           "settings": {
             "heading": "Why Rust Buster?",
             "text": "",
-            "metafield_key": "custom.why rust buster",
+            "metafield_key": "custom.why_rust_buster",
             "text_size": "t3"
           }
         },
         "summary_LiAYkX": {
           "type": "summary",
+          "disabled": true,
           "settings": {
             "text_size": "t2"
           }
