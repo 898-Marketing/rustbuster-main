@@ -396,12 +396,6 @@
     "rb_product_description_dFbWFE": {
       "type": "rb-product-description",
       "blocks": {
-        "description_GBaycD": {
-          "type": "description",
-          "settings": {
-            "heading": "Specs"
-          }
-        },
         "title_hCW8e3": {
           "type": "title",
           "settings": {
@@ -458,7 +452,6 @@
         }
       },
       "block_order": [
-        "description_GBaycD",
         "title_hCW8e3",
         "summary_LiAYkX",
         "platform_6j8b4w",
