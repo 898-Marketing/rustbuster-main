@@ -201,7 +201,7 @@
           "settings": {
             "picker_type": "button",
             "show_availability": true,
-            "box_size": "1",
+            "box_size": "2",
             "pill_text_size": "t4",
             "pill_text_weight": "500",
             "pill_text_transform": "none",
@@ -236,7 +236,7 @@
             "button_text_transform": "uppercase",
             "button_text_font_weight": "bold",
             "icon": "cart",
-            "icon_position": "left",
+            "icon_position": "right",
             "show_dynamic_checkout": true,
             "show_gift_card_recipient": true,
             "show_quantity": true,
@@ -259,6 +259,19 @@
             "text_size": "t0"
           }
         },
+        "trust_badges_Rb5Hn8": {
+          "type": "trust_badges",
+          "disabled": true,
+          "settings": {
+            "badge_1": "Made in the USA",
+            "badge_2": "Laser-cut, CNC-formed",
+            "badge_3": "Fits factory location",
+            "badge_4": "30-day returns",
+            "badge_5": "",
+            "badge_6": "",
+            "stock_visibility": "either"
+          }
+        },
         "mw_bundle_builder_addons_app_block_4ArxPR": {
           "type": "shopify://apps/mw-bundle-builder/blocks/addons-app-block/5bcb1a6d-53b5-4d9c-b4f9-19f6620da62b",
           "settings": {}
@@ -277,21 +290,9 @@
             "line_color": ""
           }
         },
-        "trust_badges_Rb5Hn8": {
-          "type": "trust_badges",
-          "disabled": true,
-          "settings": {
-            "badge_1": "Made in the USA",
-            "badge_2": "Laser-cut, CNC-formed",
-            "badge_3": "Fits factory location",
-            "badge_4": "30-day returns",
-            "badge_5": "",
-            "badge_6": "",
-            "stock_visibility": "either"
-          }
-        },
         "installer_cta_Rb2Wc6": {
           "type": "installer_cta",
+          "disabled": true,
           "settings": {
             "heading": "Not welding it yourself?",
             "body": "Find a shop near you that has installed Rust Buster panels before.",
@@ -321,9 +322,9 @@
         "buy_buttons",
         "custom_liquid_LyepzT",
         "text_UiXY6J",
+        "trust_badges_Rb5Hn8",
         "mw_bundle_builder_addons_app_block_4ArxPR",
         "spacer_mE94Fg",
-        "trust_badges_Rb5Hn8",
         "installer_cta_Rb2Wc6"
       ],
       "settings": {
@@ -356,7 +357,7 @@
         "thumbnail_layout": "desktop",
         "thumbnail_radius": 8,
         "thumbnail_scale": 100,
-        "thumbnail_image_ratio": "square",
+        "thumbnail_image_ratio": "landscape_wide",
         "thumbnail_cover": false,
         "section_color_scheme": "scheme-1",
         "media_color_scheme": "scheme-7c10a319-0c50-4838-8cde-ffe35ed77fe2",
