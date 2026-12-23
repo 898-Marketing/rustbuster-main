@@ -499,8 +499,8 @@
         "subheading_size": "h4",
         "section_color_scheme": "",
         "line_separator": "",
-        "top_padding": "pt-s",
-        "bottom_padding": "pb-s",
+        "top_padding": "pt-0",
+        "bottom_padding": "pb-0",
         "visibility": ""
       }
     },
